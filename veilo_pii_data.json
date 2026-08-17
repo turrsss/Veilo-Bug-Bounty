@@ -1,0 +1,371 @@
+{
+  "summary": {
+    "notes_total": 290,
+    "notes_spent": 221,
+    "notes_unspent": 69,
+    "tx_unique": 253,
+    "wallets_deanon": 22
+  },
+  "users": [
+    {
+      "wallet": "2LWcxHBEgppH3y7TgjKuVHpUGqaotV7zFMLaLT3wnPfo",
+      "tx_count": 39,
+      "spent": 39,
+      "unspent": 0,
+      "assets": "SOL",
+      "mint_breakdown": {
+        "11111111111111111111111111111111": 39
+      },
+      "first_activity": "2026-08-04 09:13:46 UTC",
+      "last_activity": "2026-08-07 05:17:29 UTC",
+      "note_ids": [
+        "6a756a69c8a86322e25ad834",
+        "6a7566dec8a86322e25ad82f",
+        "6a756650c8a86322e25ad82d",
+        "6a7565aac8a86322e25ad82b",
+        "6a7564d6c8a86322e25ad829"
+      ]
+    },
+    {
+      "wallet": "HDus7fH9cU4e9iKUofK4toHb6qAfCqnJp6NKb3DRpbte",
+      "tx_count": 9,
+      "spent": 9,
+      "unspent": 0,
+      "assets": "USDC",
+      "mint_breakdown": {
+        "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": 9
+      },
+      "first_activity": "2026-08-05 12:13:22 UTC",
+      "last_activity": "2026-08-05 12:26:26 UTC",
+      "note_ids": [
+        "6a732bf292935f357be34bf2",
+        "6a732ba492935f357be34bec",
+        "6a732b5792935f357be34be6",
+        "6a732b0992935f357be34be0",
+        "6a732a9892935f357be34bda"
+      ]
+    },
+    {
+      "wallet": "4HMZ68rCdX6H2csyGwbHbbZ7PQd43C1nZWNdHhJTtHyh",
+      "tx_count": 7,
+      "spent": 3,
+      "unspent": 4,
+      "assets": "SOL,USDC",
+      "mint_breakdown": {
+        "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": 1,
+        "11111111111111111111111111111111": 5
+      },
+      "first_activity": "2026-08-07 05:18:07 UTC",
+      "last_activity": "2026-08-13 20:15:27 UTC",
+      "note_ids": [
+        "6a7e25df83870d5a70c9094e",
+        "6a758403c8a86322e25ad84a",
+        "6a758304c8a86322e25ad848",
+        "6a7582b8c8a86322e25ad846",
+        "6a758132c8a86322e25ad840"
+      ]
+    },
+    {
+      "wallet": "DMjuFxmgFDFtwxE3eS8VooAGvCtP34TgAyGMMajLFSPo",
+      "tx_count": 6,
+      "spent": 5,
+      "unspent": 1,
+      "assets": "SOL",
+      "mint_breakdown": {
+        "11111111111111111111111111111111": 6
+      },
+      "first_activity": "2026-07-31 17:34:08 UTC",
+      "last_activity": "2026-08-15 09:42:27 UTC",
+      "note_ids": [
+        "6a80348383870d5a70c90e70",
+        "6a75f50bc8a86322e25ad878",
+        "6a734f9492935f357be34c06",
+        "6a70d71437dacc640caaca05",
+        "6a6efbb737dacc640caac76d"
+      ]
+    },
+    {
+      "wallet": "3k9kBGgiiiUAFUx1STfSuirBSj23vmt4YZLyKLQsEjLm",
+      "tx_count": 5,
+      "spent": 4,
+      "unspent": 1,
+      "assets": "SOL",
+      "mint_breakdown": {
+        "11111111111111111111111111111111": 5
+      },
+      "first_activity": "2026-07-28 02:58:54 UTC",
+      "last_activity": "2026-08-15 04:59:05 UTC",
+      "note_ids": [
+        "6a7ff21983870d5a70c90e4c",
+        "6a79ceaac8a86322e25adfc2",
+        "6a74578292935f357be34e72",
+        "6a7319ca92935f357be34bbe",
+        "6a681aee6a936d8185c8fa44"
+      ]
+    },
+    {
+      "wallet": "7C2AgvTeZBZ1Nr9zd6Dmzz6cctHFYvNy6Ghx3gtTJ53D",
+      "tx_count": 4,
+      "spent": 4,
+      "unspent": 0,
+      "assets": "SOL",
+      "mint_breakdown": {
+        "11111111111111111111111111111111": 4
+      },
+      "first_activity": "2026-08-10 14:27:59 UTC",
+      "last_activity": "2026-08-10 16:14:45 UTC",
+      "note_ids": [
+        "6a79f8f5c8a86322e25adfe8",
+        "6a79f25ec8a86322e25adfd9",
+        "6a79e35dc8a86322e25adfce",
+        "6a79dfefc8a86322e25adfc6"
+      ]
+    },
+    {
+      "wallet": "DMZFym17mfQJRdJuhX2dFyckTSarP7WHrJBpTtDK5eaR",
+      "tx_count": 3,
+      "spent": 3,
+      "unspent": 0,
+      "assets": "SOL,USDC",
+      "mint_breakdown": {
+        "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": 1,
+        "11111111111111111111111111111111": 2
+      },
+      "first_activity": "2026-08-02 15:21:53 UTC",
+      "last_activity": "2026-08-13 23:11:25 UTC",
+      "note_ids": [
+        "6a7e4f1d83870d5a70c9095d",
+        "6a6f638437dacc640caac77f",
+        "6a6f609137dacc640caac775"
+      ]
+    },
+    {
+      "wallet": "6dLeY6eA1MM5cDh47s535kAeSayJ3vuwzUs43MqmtFk6",
+      "tx_count": 3,
+      "spent": 3,
+      "unspent": 0,
+      "assets": "SOL",
+      "mint_breakdown": {
+        "11111111111111111111111111111111": 3
+      },
+      "first_activity": "2026-08-02 05:53:31 UTC",
+      "last_activity": "2026-08-05 03:17:35 UTC",
+      "note_ids": [
+        "6a72ab4f92935f357be3495d",
+        "6a6edbcd37dacc640caac75f",
+        "6a6edb5b37dacc640caac759"
+      ]
+    },
+    {
+      "wallet": "3c5y5swQveMoyWxG3DPhnQRXzLJcwinTLYSDHDs6hcMi",
+      "tx_count": 2,
+      "spent": 2,
+      "unspent": 0,
+      "assets": "SOL",
+      "mint_breakdown": {
+        "11111111111111111111111111111111": 2
+      },
+      "first_activity": "2026-08-07 06:53:04 UTC",
+      "last_activity": "2026-08-07 06:59:03 UTC",
+      "note_ids": [
+        "6a758237c8a86322e25ad844",
+        "6a7580d0c8a86322e25ad83d"
+      ]
+    },
+    {
+      "wallet": "Ba2fQ1LD3g6GmNhy3vdBBAgBsGrJxLUkRtbdA3KuKzHK",
+      "tx_count": 1,
+      "spent": 1,
+      "unspent": 0,
+      "assets": "USDT",
+      "mint_breakdown": {
+        "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": 1
+      },
+      "first_activity": "2026-08-15 06:57:01 UTC",
+      "last_activity": "2026-08-15 06:57:01 UTC",
+      "note_ids": [
+        "6a800dbd83870d5a70c90e59"
+      ]
+    },
+    {
+      "wallet": "8AxqtTB6gM2eMo44uvXWUfpKVfV9nstSEqJch4JbiVAQ",
+      "tx_count": 1,
+      "spent": 1,
+      "unspent": 0,
+      "assets": "SOL",
+      "mint_breakdown": {
+        "11111111111111111111111111111111": 1
+      },
+      "first_activity": "2026-08-12 16:08:46 UTC",
+      "last_activity": "2026-08-12 16:08:46 UTC",
+      "note_ids": [
+        "6a7c9a8e83870d5a70c90469"
+      ]
+    },
+    {
+      "wallet": "FsdBnaNKAgkr7GcYzwho8ydjwdb44MJkYGnQMtXN9Vju",
+      "tx_count": 1,
+      "spent": 1,
+      "unspent": 0,
+      "assets": "SOL",
+      "mint_breakdown": {
+        "11111111111111111111111111111111": 1
+      },
+      "first_activity": "2026-08-12 16:08:09 UTC",
+      "last_activity": "2026-08-12 16:08:09 UTC",
+      "note_ids": [
+        "6a7c9a6983870d5a70c90467"
+      ]
+    },
+    {
+      "wallet": "769QapTWkZFDnXnfroiifQKyo9Eq9fwy5QhYigF4wZq4",
+      "tx_count": 1,
+      "spent": 1,
+      "unspent": 0,
+      "assets": "USDC",
+      "mint_breakdown": {
+        "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": 1
+      },
+      "first_activity": "2026-08-11 09:32:40 UTC",
+      "last_activity": "2026-08-11 09:32:40 UTC",
+      "note_ids": [
+        "6a7aec38c8a86322e25ae31d"
+      ]
+    },
+    {
+      "wallet": "61rA9icBd244XbSxvfeQY66rGnarNT7SpH55PFYBwqpQ",
+      "tx_count": 1,
+      "spent": 1,
+      "unspent": 0,
+      "assets": "SOL",
+      "mint_breakdown": {
+        "11111111111111111111111111111111": 1
+      },
+      "first_activity": "2026-08-10 17:24:28 UTC",
+      "last_activity": "2026-08-10 17:24:28 UTC",
+      "note_ids": [
+        "6a7a094cc8a86322e25adff9"
+      ]
+    },
+    {
+      "wallet": "DTKA9NVPJCgiVgkTtFtTupBdLAbMqcFyk4LUMHsozgJh",
+      "tx_count": 1,
+      "spent": 1,
+      "unspent": 0,
+      "assets": "SOL",
+      "mint_breakdown": {
+        "11111111111111111111111111111111": 1
+      },
+      "first_activity": "2026-08-10 16:23:50 UTC",
+      "last_activity": "2026-08-10 16:23:50 UTC",
+      "note_ids": [
+        "6a79fb16c8a86322e25adff1"
+      ]
+    },
+    {
+      "wallet": "AF3ppB5K3wAAVWe5qQeencyRZvFNvroqkWPvg1RfeRH2",
+      "tx_count": 1,
+      "spent": 1,
+      "unspent": 0,
+      "assets": "SOL",
+      "mint_breakdown": {
+        "11111111111111111111111111111111": 1
+      },
+      "first_activity": "2026-08-10 11:01:22 UTC",
+      "last_activity": "2026-08-10 11:01:22 UTC",
+      "note_ids": [
+        "6a79af82c8a86322e25adf86"
+      ]
+    },
+    {
+      "wallet": "F2xJ6o83VncQeK7vwSZdWgCBHDWrQ2mY9jpTAJaN5i7G",
+      "tx_count": 1,
+      "spent": 1,
+      "unspent": 0,
+      "assets": "SOL",
+      "mint_breakdown": {
+        "11111111111111111111111111111111": 1
+      },
+      "first_activity": "2026-08-09 10:51:48 UTC",
+      "last_activity": "2026-08-09 10:51:48 UTC",
+      "note_ids": [
+        "6a785bc4c8a86322e25add13"
+      ]
+    },
+    {
+      "wallet": "AaoQxkwtLWDLPwdmMD1LiVoi3fiX9kd1FVvXr9SBFsfh",
+      "tx_count": 1,
+      "spent": 1,
+      "unspent": 0,
+      "assets": "SOL",
+      "mint_breakdown": {
+        "11111111111111111111111111111111": 1
+      },
+      "first_activity": "2026-08-07 08:53:43 UTC",
+      "last_activity": "2026-08-07 08:53:43 UTC",
+      "note_ids": [
+        "6a759d17c8a86322e25ad85c"
+      ]
+    },
+    {
+      "wallet": "EQwjx5upySvFpKFYdFFCeQhHZK2FJHR8iD3RWKzcxhbp",
+      "tx_count": 1,
+      "spent": 1,
+      "unspent": 0,
+      "assets": "SOL",
+      "mint_breakdown": {
+        "11111111111111111111111111111111": 1
+      },
+      "first_activity": "2026-08-07 08:24:29 UTC",
+      "last_activity": "2026-08-07 08:24:29 UTC",
+      "note_ids": [
+        "6a75963dc8a86322e25ad855"
+      ]
+    },
+    {
+      "wallet": "34XWYsmPty5S8DWWnCKrUiNDs2R2AYB1g5TaBtbcNBSb",
+      "tx_count": 1,
+      "spent": 1,
+      "unspent": 0,
+      "assets": "USDC",
+      "mint_breakdown": {
+        "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": 1
+      },
+      "first_activity": "2026-08-06 08:10:46 UTC",
+      "last_activity": "2026-08-06 08:10:46 UTC",
+      "note_ids": [
+        "6a74418692935f357be34e62"
+      ]
+    },
+    {
+      "wallet": "CYSHAaRm1QwrLKkjNVR5JbHVgy619KkP7ibwUwMex5kT",
+      "tx_count": 1,
+      "spent": 1,
+      "unspent": 0,
+      "assets": "SOL",
+      "mint_breakdown": {
+        "11111111111111111111111111111111": 1
+      },
+      "first_activity": "2026-08-03 15:00:20 UTC",
+      "last_activity": "2026-08-03 15:00:20 UTC",
+      "note_ids": [
+        "6a70ad0437dacc640caac9f9"
+      ]
+    },
+    {
+      "wallet": "F6GSZu6cYQDz5oBZXcpkP9LcwjgP8hGfAhxHsSWPjgW2",
+      "tx_count": 1,
+      "spent": 1,
+      "unspent": 0,
+      "assets": "USDC",
+      "mint_breakdown": {
+        "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": 1
+      },
+      "first_activity": "2026-08-03 08:18:43 UTC",
+      "last_activity": "2026-08-03 08:18:43 UTC",
+      "note_ids": [
+        "6a704ee337dacc640caac9ec"
+      ]
+    }
+  ]
+}
